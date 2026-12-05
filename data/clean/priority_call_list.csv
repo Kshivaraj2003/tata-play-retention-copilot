@@ -1,0 +1,51 @@
+subscriber_id,segment_name,risk_score,monthly_recharge_inr,revenue_at_risk,offer
+TP01420,New subscribers,0.8866666666666667,999,885.7800000000001,Free add-on pack for 2 months
+TP00925,Established mid-tier viewers,0.8266666666666667,1048,866.3466666666667,15% loyalty discount on next 3 recharges
+TP01647,New subscribers,0.82,999,819.18,Free add-on pack for 2 months
+TP00387,Premium power viewers,0.8333333333333334,946,788.3333333333334,Auto-renew setup call + 7-day grace extension
+TP00260,New subscribers,0.9,848,763.2,Free add-on pack for 2 months
+TP00085,Established mid-tier viewers,0.6933333333333334,1097,760.5866666666667,Auto-renew setup call + 7-day grace extension
+TP00770,Premium power viewers,0.7233333333333334,1048,758.0533333333334,Auto-renew setup call + 7-day grace extension
+TP00986,New subscribers,0.8933333333333333,848,757.5466666666666,Free add-on pack for 2 months
+TP02246,New subscribers,0.8733333333333333,848,740.5866666666666,Free add-on pack for 2 months
+TP01548,Premium power viewers,0.6266666666666667,1146,718.1600000000001,15% loyalty discount on next 3 recharges
+TP01251,Premium power viewers,0.7866666666666666,897,705.64,Auto-renew setup call + 7-day grace extension
+TP00447,New subscribers,0.7033333333333334,999,702.63,Free add-on pack for 2 months
+TP00453,New subscribers,0.7033333333333334,999,702.63,Free add-on pack for 2 months
+TP01055,Premium power viewers,0.63,1097,691.11,15% loyalty discount on next 3 recharges
+TP01620,New subscribers,0.7866666666666666,848,667.0933333333332,Free add-on pack for 2 months
+TP00666,New subscribers,0.83,799,663.17,Auto-renew setup call + 7-day grace extension
+TP01198,Premium power viewers,0.7266666666666667,897,651.82,15% loyalty discount on next 3 recharges
+TP02228,Established mid-tier viewers,0.5933333333333334,1097,650.8866666666668,15% loyalty discount on next 3 recharges
+TP02346,Premium power viewers,0.7666666666666667,848,650.1333333333333,Auto-renew setup call + 7-day grace extension
+TP01270,New subscribers,0.8066666666666666,799,644.5266666666666,Free add-on pack for 2 months
+TP01321,Established mid-tier viewers,0.5866666666666667,1097,643.5733333333334,Free add-on pack for 2 months
+TP02043,New subscribers,0.8033333333333333,799,641.8633333333333,Free add-on pack for 2 months
+TP02032,Premium power viewers,0.5566666666666666,1146,637.9399999999999,15% loyalty discount on next 3 recharges
+TP00450,New subscribers,0.75,848,636.0,Free add-on pack for 2 months
+TP01889,Premium power viewers,0.7933333333333333,799,633.8733333333333,Auto-renew setup call + 7-day grace extension
+TP00798,Established mid-tier viewers,0.7333333333333333,848,621.8666666666667,Auto-renew setup call + 7-day grace extension
+TP00994,New subscribers,0.7266666666666667,848,616.2133333333334,Free add-on pack for 2 months
+TP00198,Premium power viewers,0.5566666666666666,1097,610.6633333333333,Auto-renew setup call + 7-day grace extension
+TP02009,New subscribers,0.8733333333333333,697,608.7133333333333,15% loyalty discount on next 3 recharges
+TP01232,New subscribers,0.7166666666666667,848,607.7333333333333,Free add-on pack for 2 months
+TP01130,New subscribers,0.7566666666666667,799,604.5766666666667,Free add-on pack for 2 months
+TP01875,Established mid-tier viewers,0.8666666666666667,697,604.0666666666667,Auto-renew setup call + 7-day grace extension
+TP00073,New subscribers,0.71,848,602.0799999999999,Free add-on pack for 2 months
+TP00397,New subscribers,0.6966666666666667,848,590.7733333333333,Free add-on pack for 2 months
+TP01187,New subscribers,0.5566666666666666,1048,583.3866666666667,Free add-on pack for 2 months
+TP01643,New subscribers,0.6866666666666666,848,582.2933333333333,Free add-on pack for 2 months
+TP02019,New subscribers,0.7266666666666667,799,580.6066666666667,Free add-on pack for 2 months
+TP00247,Premium power viewers,0.5766666666666667,999,576.09,15% loyalty discount on next 3 recharges
+TP00328,Established mid-tier viewers,0.6666666666666666,848,565.3333333333333,15% loyalty discount on next 3 recharges
+TP00437,New subscribers,0.8533333333333334,648,552.96,Free add-on pack for 2 months
+TP01063,Premium power viewers,0.5266666666666666,1048,551.9466666666666,15% loyalty discount on next 3 recharges
+TP00204,Established mid-tier viewers,0.85,648,550.8,15% loyalty discount on next 3 recharges
+TP01542,Premium power viewers,0.79,697,550.63,Auto-renew setup call + 7-day grace extension
+TP01460,New subscribers,0.55,999,549.45,Free add-on pack for 2 months
+TP01876,Premium power viewers,0.64,848,542.72,15% loyalty discount on next 3 recharges
+TP00794,New subscribers,0.6766666666666666,799,540.6566666666666,Free add-on pack for 2 months
+TP01125,Established mid-tier viewers,0.8333333333333334,648,540.0,Auto-renew setup call + 7-day grace extension
+TP00923,Premium power viewers,0.4866666666666667,1097,533.8733333333333,15% loyalty discount on next 3 recharges
+TP00616,New subscribers,0.89,599,533.11,Free add-on pack for 2 months
+TP01680,Established mid-tier viewers,0.82,648,531.36,15% loyalty discount on next 3 recharges
